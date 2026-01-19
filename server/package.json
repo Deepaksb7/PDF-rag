@@ -17,13 +17,18 @@
     "@types/node": "^25.0.8"
   },
   "dependencies": {
+    "@google/genai": "^1.37.0",
+    "@google/generative-ai": "^0.24.1",
     "@langchain/community": "^1.1.4",
     "@langchain/core": "^1.1.15",
+    "@langchain/google-genai": "^2.1.10",
     "@langchain/google-vertexai": "^2.1.10",
     "@langchain/qdrant": "^1.0.1",
     "bullmq": "^5.66.5",
     "cors": "^2.8.5",
+    "dotenv": "^16.6.1",
     "express": "^5.2.1",
-    "multer": "^2.0.2"
+    "multer": "^2.0.2",
+    "pdf-parse": "^1.1.1"
   }
 }
